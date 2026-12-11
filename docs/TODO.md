@@ -5,9 +5,8 @@ Vue courte. Le détail est dans [ROADMAP.md](ROADMAP.md), le comportement attend
 _Dernière mise à jour : 2026-12-11._
 
 ## Priorités
-1. CI verte sur les deux loaders (mise en place, poubelle).
-2. Vérification en jeu de la poubelle sur les deux loaders (IN_GAME_TESTING.md).
-3. Module zoom.
+1. Vérification en jeu de la poubelle sur les deux loaders (IN_GAME_TESTING.md).
+2. Module zoom.
 
 ## À vérifier en jeu (Lyphmeno)
 - Poubelle : IN_GAME_TESTING.md, « Poubelle ».

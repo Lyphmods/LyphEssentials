@@ -5,8 +5,8 @@ Chaque étape se termine par une CI verte sur les deux loaders et une vérificat
 ## Étape en cours : 1. Mise en place et module poubelle
 - [x] Spécification de la poubelle (SPEC.md §2)
 - [x] Cœur de la poubelle en Java pur, testé (`core.trash`)
-- [ ] Dépôt multiloader, LyphCore 0.1.0 embarqué, CI verte et serveur démarré sur les deux loaders
-- [ ] Case poubelle, réseau, options LyphCore
+- [x] Dépôt multiloader, LyphCore 0.1.0 embarqué, CI verte et serveur démarré sur les deux loaders, avec LyphCore chargé (2026-12-11)
+- [x] Case poubelle, réseau, options LyphCore (2026-12-11 ; le client n'est pas encore vu en jeu)
 - [ ] Vérification en jeu sur les deux loaders (IN_GAME_TESTING.md)
 
 ## Étapes suivantes
