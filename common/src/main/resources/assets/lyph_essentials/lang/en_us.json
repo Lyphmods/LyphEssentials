@@ -1,0 +1,10 @@
+{
+	"lyph_essentials.trash": "Trash",
+	"lyph_essentials.trash.confirm": "Click again to destroy",
+	"lyph_essentials.config.trash.enabled": "Trash slot",
+	"lyph_essentials.config.trash.enabled.tooltip": "A trash slot under the inventory, for everyone in this world.",
+	"lyph_essentials.config.trash.visible": "Show the trash slot",
+	"lyph_essentials.config.trash.visible.tooltip": "Hide it for yourself only.",
+	"lyph_essentials.config.trash.confirm_valuable": "Confirm valuable items",
+	"lyph_essentials.config.trash.confirm_valuable.tooltip": "Enchanted, renamed, rare items and item containers need a second click."
+}

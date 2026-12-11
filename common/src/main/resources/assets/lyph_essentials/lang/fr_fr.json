@@ -1,0 +1,10 @@
+{
+	"lyph_essentials.trash": "Poubelle",
+	"lyph_essentials.trash.confirm": "Cliquez encore pour détruire",
+	"lyph_essentials.config.trash.enabled": "Case poubelle",
+	"lyph_essentials.config.trash.enabled.tooltip": "Une case poubelle sous l'inventaire, pour tout le monde dans ce monde.",
+	"lyph_essentials.config.trash.visible": "Afficher la poubelle",
+	"lyph_essentials.config.trash.visible.tooltip": "La masquer pour vous seulement.",
+	"lyph_essentials.config.trash.confirm_valuable": "Confirmer les objets précieux",
+	"lyph_essentials.config.trash.confirm_valuable.tooltip": "Les objets enchantés, renommés, rares et les contenants demandent un second clic."
+}

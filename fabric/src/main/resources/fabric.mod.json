@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${version}",
+	"name": "${mod_name}",
+	"description": "${description}",
+	"authors": ["${mod_author}"],
+	"contact": {
+		"sources": "https://github.com/Lyphmods/LyphEssentials"
+	},
+	"license": "${license}",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["io.github.lyphmods.essentials.fabric.LyphEssentialsFabric"],
+		"client": ["io.github.lyphmods.essentials.fabric.LyphEssentialsFabricClient"]
+	},
+	"mixins": ["lyph_essentials.mixins.json"],
+	"depends": {
+		"lyph_core": ">=${lyph_core_version_min}",
+		"fabricloader": ">=${fabric_loader_version}",
+		"fabric-api": "*",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=${java_version}"
+	}
+}
