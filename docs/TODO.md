@@ -6,7 +6,7 @@ _Dernière mise à jour : 2026-12-11._
 
 ## Priorités
 1. Vérification en jeu de la poubelle sur les deux loaders (IN_GAME_TESTING.md).
-2. Module zoom.
+2. Prochain module, au choix de Lyphmeno (le zoom part dans LyphBackpack : DECISIONS.md).
 
 ## À vérifier en jeu (Lyphmeno)
 - Poubelle : IN_GAME_TESTING.md, « Poubelle ».

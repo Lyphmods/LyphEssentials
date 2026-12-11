@@ -24,5 +24,8 @@ La poubelle est un widget de l'écran qui envoie des demandes au serveur, et non
 ## 2026-12-11 — Accesseur mixin pour la position du cadre
 `AbstractContainerScreenAccessor` lit `leftPos`, `topPos`, `imageWidth`, `imageHeight` : la case suit le cadre quand le livre de recettes le décale. NeoForge a `getGuiLeft()`, Fabric rien d'équivalent ; un accesseur (lecture seule) ne peut pas entrer en conflit avec un autre mod.
 
+## 2026-12-11 — Le zoom part dans LyphBackpack
+Décision de Lyphmeno : le zoom n'existe que lorsqu'une longue-vue est rangée dans son emplacement du sac (comme le sac de couchage). Il dépend donc d'un objet et du sac : ce n'est plus un module de confort, il revient à LyphBackpack. Pistes techniques relevées en 26.3 (à vérifier là-bas) : champ de vision calculé dans `Camera.calculateFov(float)` (NeoForge : `ViewportEvent.ComputeFov`), souris dans `MouseHandler.turnPlayer(double)` et `onScroll(long, double, double)` (NeoForge : `CalculatePlayerTurnEvent`, `InputEvent.MouseScrollingEvent`), touches avec `KeyMapping.Category.register(Identifier)`.
+
 ## Ouvert
 _(Rien.)_
